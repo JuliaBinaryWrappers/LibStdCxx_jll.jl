@@ -1,10 +1,568 @@
-[[LibStdCxx]]
+[[libstdcxx]]
+arch = "aarch64"
+git-tree-sha1 = "c263aea9e6af70c27c081c921a24cb1e6b46ca38"
+os = "macos"
+os_version = "20.0.0"
+
+    [[libstdcxx.download]]
+    sha256 = "0cc8f24f90131449ae61d6f69fff72f2be2efa3a411fe056e70f58472e8080d0"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx.v14.4.0.aarch64-apple-darwin20.tar.gz"
+[[libstdcxx]]
+arch = "aarch64"
+git-tree-sha1 = "ad5f4ddbf356ab449a770b289663cf4bc327ee76"
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx.download]]
+    sha256 = "abc4bf67cb0821ed1008b8b0348f2a6cca1ba2cf693b8f415bc5322fef22a9f7"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx.v14.4.0.aarch64-linux-gnu.tar.gz"
+[[libstdcxx]]
+arch = "aarch64"
+git-tree-sha1 = "4a9fc281d0b6cac0023ed7eaa972cfeaa6d6721d"
+libc = "musl"
+os = "linux"
+
+    [[libstdcxx.download]]
+    sha256 = "43cb872f447df5cc9dec87c77e623c9c50ddcbd6c0c5f8853e900f03ec025cb9"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx.v14.4.0.aarch64-linux-musl.tar.gz"
+[[libstdcxx]]
+arch = "aarch64"
+git-tree-sha1 = "faea69b9a629d4a9f53bab00fa7566f41718db22"
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[libstdcxx.download]]
+    sha256 = "dfd08524183562d17a0483661979501a8ce75811e74e529db7fe12d5b2ef452e"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx.v14.4.0.aarch64-unknown-freebsd14.1.tar.gz"
+[[libstdcxx]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "f7f7e109b7446075aff51ea845ce3610e8d8b673"
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx.download]]
+    sha256 = "be9e6a08fdd1a6a32031053a8bb459021db7f6c2d55b60b61261baa749f0d92d"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx.v14.4.0.armv6l-linux-gnueabihf.tar.gz"
+[[libstdcxx]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "3bbfd3329fbf613587cab335219c0d70f424a7c1"
+libc = "musl"
+os = "linux"
+
+    [[libstdcxx.download]]
+    sha256 = "ffa6d53b7f60ded345d6744dcd1d4e3181e5a393da5d7ed68b6e9dada11e904d"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx.v14.4.0.armv6l-linux-musleabihf.tar.gz"
+[[libstdcxx]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "b0156d166c53055e5ba3814bf64da6b54782668e"
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx.download]]
+    sha256 = "cc31fed1ff9aa52cdcc55d0ec6546edbe4fab51cb0f7c4fce4addfb7b71e51e4"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx.v14.4.0.armv7l-linux-gnueabihf.tar.gz"
+[[libstdcxx]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "5f350adb6c102cd970ab9c0e03ca23a86ad6dc41"
+libc = "musl"
+os = "linux"
+
+    [[libstdcxx.download]]
+    sha256 = "a78d9e9ac9e971b8c1b967c9a3537451884eee12e635af7edd91d12f1076f908"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx.v14.4.0.armv7l-linux-musleabihf.tar.gz"
+[[libstdcxx]]
+arch = "i686"
+git-tree-sha1 = "9f81f7dff82fc5ca7892a57301debc1ffba6790f"
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx.download]]
+    sha256 = "9accd439d6a1a055d0cf9efc52015d5458cfd7d75e5bd4a8b98ea075998256e2"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx.v14.4.0.i686-linux-gnu.tar.gz"
+[[libstdcxx]]
+arch = "i686"
+git-tree-sha1 = "3fa75acafbe96f41a69d1bc71b66aceb51ae4a58"
+libc = "musl"
+os = "linux"
+
+    [[libstdcxx.download]]
+    sha256 = "b703c34df92bfdb08535403aedd5edc70f87836e7e0ccacd3c5013321a5dd5d7"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx.v14.4.0.i686-linux-musl.tar.gz"
+[[libstdcxx]]
+arch = "i686"
+git-tree-sha1 = "6b55479721b8636afb9e28727076ebb5914766dc"
+libc = "msvcrt"
+os = "windows"
+
+    [[libstdcxx.download]]
+    sha256 = "0e39715a13963bec0bf8086384090fd7654871fd466bf57b2241d6f4245540ad"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx.v14.4.0.i686-w64-mingw32.tar.gz"
+[[libstdcxx]]
+arch = "powerpc64le"
+git-tree-sha1 = "df8b4d8817e1cc2281dd63b0832b298096dad7bb"
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx.download]]
+    sha256 = "2d51cf5d14af2c18085ce217f347c7d2fce124c072b64a925e7ce574d91bb25c"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx.v14.4.0.powerpc64le-linux-gnu.tar.gz"
+[[libstdcxx]]
+arch = "riscv64"
+git-tree-sha1 = "a09c3b044e03ea7ff4b495f53ee82eee3957cb51"
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx.download]]
+    sha256 = "f14f1ed27772972effaa523eea43d7cecca558037fced8779e8bafb3224e09ba"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx.v14.4.0.riscv64-linux-gnu.tar.gz"
+[[libstdcxx]]
 arch = "x86_64"
-git-tree-sha1 = "d1fd8b7b6a26aaa13e4fd714030afb886386742e"
+git-tree-sha1 = "aef67353f19846f093332ef83eda5c21a239606c"
+os = "macos"
+os_version = "14.0.0"
+
+    [[libstdcxx.download]]
+    sha256 = "6f84539d8673dea75f5bafdb893eb51c04f84f6396a616826813eb5a4dca1b61"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx.v14.4.0.x86_64-apple-darwin14.tar.gz"
+[[libstdcxx]]
+arch = "x86_64"
+git-tree-sha1 = "e3377288bfeda85388720f12a47bfd577a2bb5c6"
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx.download]]
+    sha256 = "22ee7443f0b3b8cce543bf3ca4acfa37b5b5c6b9e276ce208a6b11f6b5f3fdbc"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx.v14.4.0.x86_64-linux-gnu.tar.gz"
+[[libstdcxx]]
+arch = "x86_64"
+git-tree-sha1 = "35f966b0ccc74a0ebb0d3a8dbef07e82b0dd221e"
 libc = "glibc"
 os = "linux"
 sanitize = "memory"
 
-    [[LibStdCxx.download]]
-    sha256 = "1ae9c4c0e3ae509ad4532832b04a43faf56bc48e6125f520f0d03511ca65a02d"
-    url = "https://github.com/JuliaBinaryWrappers/LibStdCxx_jll.jl/releases/download/LibStdCxx-v12.1.0+1/LibStdCxx.v12.1.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
+    [[libstdcxx.download]]
+    sha256 = "275201c72db69a2df1d64a1800d21be22ef66ef1fd2375aeb99cb78bafcf4e97"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx.v14.4.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
+[[libstdcxx]]
+arch = "x86_64"
+git-tree-sha1 = "7e7b2c82c68981930e34255bb8bc52d245005bc0"
+libc = "musl"
+os = "linux"
+
+    [[libstdcxx.download]]
+    sha256 = "ae70d7974e6b1d4e5eb5399d84f7e93e43a5d337fd13bc1cf8894b8b5c3019c0"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx.v14.4.0.x86_64-linux-musl.tar.gz"
+[[libstdcxx]]
+arch = "x86_64"
+git-tree-sha1 = "e0de180e7a31fecf011c19808f8c941f82a0e3b3"
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[libstdcxx.download]]
+    sha256 = "c7bf3947a44e0daaa7b10a85da019b7a8fb7c97b39ef2b09cbf27b2d3a20ac16"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx.v14.4.0.x86_64-unknown-freebsd14.1.tar.gz"
+[[libstdcxx]]
+arch = "x86_64"
+git-tree-sha1 = "2b2695442a944a1b190c4e1785e2e8f05c8c09a7"
+libc = "msvcrt"
+os = "windows"
+
+    [[libstdcxx.download]]
+    sha256 = "963815f5e8157873c187a5dc18fd594fe43d7fc8ad2488e9350fe2e0b454447a"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx.v14.4.0.x86_64-w64-mingw32.tar.gz"
+
+[[libstdcxx-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "7f5ae7126489be6ef7c2aa47b027c383f9eb3a8c"
+lazy = true
+os = "macos"
+os_version = "20.0.0"
+
+    [[libstdcxx-build_log.download]]
+    sha256 = "44b9585fd7b668eb3d68817d0714a9fa24928921df91cdca00227fe3fa2dc6f2"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-build_log.v14.4.0.aarch64-apple-darwin20.tar.gz"
+[[libstdcxx-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "36996c2eb2c004dd858cd749efb3062ea9f806e2"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx-build_log.download]]
+    sha256 = "c5cc8c9f7fc660a0a9be05357b6f522cf99c3744af7c43ce809839c1736cf754"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-build_log.v14.4.0.aarch64-linux-gnu.tar.gz"
+[[libstdcxx-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "e3bf281298baea88475214e81b55054145a5b175"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[libstdcxx-build_log.download]]
+    sha256 = "6c6b6ea3f4d4beb2846964c7b228e8e74e96abef997105d351295522c9926d46"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-build_log.v14.4.0.aarch64-linux-musl.tar.gz"
+[[libstdcxx-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "e691dfd7b5cd45ab3c2c777b7e6911e7dd427a2b"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[libstdcxx-build_log.download]]
+    sha256 = "3301e0bdc8180ec97222dd7c5035ef91cb0ba134f5d01394126eea4b1fe7e2cb"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-build_log.v14.4.0.aarch64-unknown-freebsd14.1.tar.gz"
+[[libstdcxx-build_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "6af9845549698689cc441d9dc1fd2c422a6c3c56"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx-build_log.download]]
+    sha256 = "b36c331edbc272333d387416b0fcb7b1fada4e946ed730bee1e30bef0ee2249b"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-build_log.v14.4.0.armv6l-linux-gnueabihf.tar.gz"
+[[libstdcxx-build_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "75024cdec9cae1b7d9274e19a99edcef77b0b264"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[libstdcxx-build_log.download]]
+    sha256 = "96bbcaebdf3113d5200fa53664defe518af3e5dbddcedded8e3741274d496a96"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-build_log.v14.4.0.armv6l-linux-musleabihf.tar.gz"
+[[libstdcxx-build_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "50dddeb21f518f7d51fdccb29a18048b6d727e5a"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx-build_log.download]]
+    sha256 = "2d1262bbd58743f3e99b248f6d4bafa748ca5201f2628c80a2957159b9c4a412"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-build_log.v14.4.0.armv7l-linux-gnueabihf.tar.gz"
+[[libstdcxx-build_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "93645a4c0b1551f2a57a1e15c3100305177dc421"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[libstdcxx-build_log.download]]
+    sha256 = "b0a5d27eb7c1841896314a0d7f9ff8df05f3930ad14e21db00f4de2305418b29"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-build_log.v14.4.0.armv7l-linux-musleabihf.tar.gz"
+[[libstdcxx-build_log]]
+arch = "i686"
+git-tree-sha1 = "c3e5eeb89c7b97409bbb6e2d970485dc1938029f"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx-build_log.download]]
+    sha256 = "dba32ac5919a5d5b318c8944df424e6be35345b684615589b2c543421158e55a"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-build_log.v14.4.0.i686-linux-gnu.tar.gz"
+[[libstdcxx-build_log]]
+arch = "i686"
+git-tree-sha1 = "942f46f3ab3c2e439dbd6526d52d224297c35140"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[libstdcxx-build_log.download]]
+    sha256 = "dccb94540f7da303c2eae3abf972662c4b5e0cf40855293b12fd30d286d9dbf5"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-build_log.v14.4.0.i686-linux-musl.tar.gz"
+[[libstdcxx-build_log]]
+arch = "i686"
+git-tree-sha1 = "01dc0f283e0be3e04ed155beb23362483ad8db73"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[libstdcxx-build_log.download]]
+    sha256 = "47795f8099bdc9f26221785794d0ada2ed1273c9db9808c9963b0c224d242d7a"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-build_log.v14.4.0.i686-w64-mingw32.tar.gz"
+[[libstdcxx-build_log]]
+arch = "powerpc64le"
+git-tree-sha1 = "7fa8d3b1444692a75a0b53a5bdd424e713c680dc"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx-build_log.download]]
+    sha256 = "69a68f8a6302e4ba94e2316c4a08bb80717d4fbbaf414439f0dd1fd60f27a0af"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-build_log.v14.4.0.powerpc64le-linux-gnu.tar.gz"
+[[libstdcxx-build_log]]
+arch = "riscv64"
+git-tree-sha1 = "619330e9dde15058b74ee16163c7e95ecd568212"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx-build_log.download]]
+    sha256 = "e0debc826a02715c8a185aefea7a51f4e1cb62425f0cbed350670ec11f569ebf"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-build_log.v14.4.0.riscv64-linux-gnu.tar.gz"
+[[libstdcxx-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "dba3e9381a270bf0297a0e74140ed0a5a095380e"
+lazy = true
+os = "macos"
+os_version = "14.0.0"
+
+    [[libstdcxx-build_log.download]]
+    sha256 = "2984ac5055d0d9891e6cd55dd5c9b7fea2416290e153fdbc39faccb9db4476f6"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-build_log.v14.4.0.x86_64-apple-darwin14.tar.gz"
+[[libstdcxx-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "ecf41b57f378088836e124b47a81f3eeb8e56ed2"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx-build_log.download]]
+    sha256 = "426207f105adedfbda797f085669dc387b127281335679eebf7b2359fa049544"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-build_log.v14.4.0.x86_64-linux-gnu.tar.gz"
+[[libstdcxx-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "b4d2aadc3886d19ccbc8db5535c69c59b0742ffc"
+lazy = true
+libc = "glibc"
+os = "linux"
+sanitize = "memory"
+
+    [[libstdcxx-build_log.download]]
+    sha256 = "2e8af6e868393dc5912aecc0d41fa5a585c328ea1fad3fb13219f06a59baab47"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-build_log.v14.4.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
+[[libstdcxx-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "2dda0fba723c3591f2d90d508f07001662566705"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[libstdcxx-build_log.download]]
+    sha256 = "f446d9c494422ec50f3d23214c55fb673642496a9b265f24f058b4ba2faec1d1"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-build_log.v14.4.0.x86_64-linux-musl.tar.gz"
+[[libstdcxx-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "aa6d4b54e8602167b4c1654fcdcd72256d1ce204"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[libstdcxx-build_log.download]]
+    sha256 = "7d82d3e2ab57efa065360fec151f1dc28724d42b7c085bff0593e819a5af85ed"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-build_log.v14.4.0.x86_64-unknown-freebsd14.1.tar.gz"
+[[libstdcxx-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "c47ecbfda612ad1f3cac862f3296dcaaa71f8e95"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[libstdcxx-build_log.download]]
+    sha256 = "52ca64128fdf163b121ad34fdbe2bcfdb31395fd776376f042fc3a900cabea0b"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-build_log.v14.4.0.x86_64-w64-mingw32.tar.gz"
+
+[[libstdcxx-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "05786c281a27fbb7fd308133e4c8b17cedc3638e"
+lazy = true
+os = "macos"
+os_version = "20.0.0"
+
+    [[libstdcxx-extract_log.download]]
+    sha256 = "031ffc99fd9efdb08dbdda399b5afaaec2ec58152fce7a5e5629bf4a76cc6497"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-extract_log.v14.4.0.aarch64-apple-darwin20.tar.gz"
+[[libstdcxx-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "d731c190eccc5daa38121550bdb4a02e53771359"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx-extract_log.download]]
+    sha256 = "9730bbb544753b5f2d34899918422b292ba066cfa1c69fa0bfe9cd97f32c4483"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-extract_log.v14.4.0.aarch64-linux-gnu.tar.gz"
+[[libstdcxx-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "c70c947d610463e5858bc8c4e5ef258c89832cf4"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[libstdcxx-extract_log.download]]
+    sha256 = "98644e8e0024d55aa1b820a75a46da50ffda96d03e15478189ba191a4f609990"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-extract_log.v14.4.0.aarch64-linux-musl.tar.gz"
+[[libstdcxx-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "eb6c2b65e19bfd5631075ff9e37c7bf9bb7fc665"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[libstdcxx-extract_log.download]]
+    sha256 = "2d33cdb6bf81f37f5898e95945e97eaa8b83606c932419acd79c97f530ddfa01"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-extract_log.v14.4.0.aarch64-unknown-freebsd14.1.tar.gz"
+[[libstdcxx-extract_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "22e36686ae73b27291059429139d2e011ac91bdf"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx-extract_log.download]]
+    sha256 = "c25edea8c70d5d6fab5a009b03531920d8629fe598bcf47ae3abd1ced1fa5705"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-extract_log.v14.4.0.armv6l-linux-gnueabihf.tar.gz"
+[[libstdcxx-extract_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "570b27a4b266d24fd92ae581d0cc06d06fb6c699"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[libstdcxx-extract_log.download]]
+    sha256 = "b0c54500afc39a6f4953600148ac7a0941f799f9ba179ae17c970e08ba3637ba"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-extract_log.v14.4.0.armv6l-linux-musleabihf.tar.gz"
+[[libstdcxx-extract_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "89c456852328cad86ec43ac77dcdc6d75d9f952b"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx-extract_log.download]]
+    sha256 = "f21c35cd6d8207ec4988e1a99ff43db60ec6ce91236e7078b40d33878be36e24"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-extract_log.v14.4.0.armv7l-linux-gnueabihf.tar.gz"
+[[libstdcxx-extract_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "8cc1d708fce596dd232d98bfff1f165947a143ce"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[libstdcxx-extract_log.download]]
+    sha256 = "fdec70978e4257c3e4c46b65a5238aba32eaf04e116fb8f0b68280498d0cc3fb"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-extract_log.v14.4.0.armv7l-linux-musleabihf.tar.gz"
+[[libstdcxx-extract_log]]
+arch = "i686"
+git-tree-sha1 = "62a4ae2448f25e07c27f7aca6041a3897282bfb0"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx-extract_log.download]]
+    sha256 = "f27973b0343dbd7013de821721a44163b9fd6e1049fc303e75f49ea24c166f48"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-extract_log.v14.4.0.i686-linux-gnu.tar.gz"
+[[libstdcxx-extract_log]]
+arch = "i686"
+git-tree-sha1 = "9a0a29d5b36dd04d3e835c8ebb4fb32092cd14e9"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[libstdcxx-extract_log.download]]
+    sha256 = "baf77785fcec45c655378ed1e47090cce252965c5c578d9d3b0767edddad7b4b"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-extract_log.v14.4.0.i686-linux-musl.tar.gz"
+[[libstdcxx-extract_log]]
+arch = "i686"
+git-tree-sha1 = "205e9f4944a322fea3e0189fb19ec188847e5ab3"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[libstdcxx-extract_log.download]]
+    sha256 = "38709a35893306b77120e7fba2bbcff9e3487e2e68306ef87ca64c1496393d8d"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-extract_log.v14.4.0.i686-w64-mingw32.tar.gz"
+[[libstdcxx-extract_log]]
+arch = "powerpc64le"
+git-tree-sha1 = "2066bcf0fee8ccb6acdf2f250cef26366e9eb8af"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx-extract_log.download]]
+    sha256 = "4049e8af228ec2e13756f4cb5a6a52706f935b825a52d3640b7076729bb0c27f"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-extract_log.v14.4.0.powerpc64le-linux-gnu.tar.gz"
+[[libstdcxx-extract_log]]
+arch = "riscv64"
+git-tree-sha1 = "f67ee62f34c59ae84430236f0050de0331a0d0d3"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx-extract_log.download]]
+    sha256 = "68056e42f67bb3be42238f0ee3b3b4a7188be8b43276f0899358ea96b26c6a32"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-extract_log.v14.4.0.riscv64-linux-gnu.tar.gz"
+[[libstdcxx-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "83e0b9fb6cd38ce736ff6337320459c7edd0a2c0"
+lazy = true
+os = "macos"
+os_version = "14.0.0"
+
+    [[libstdcxx-extract_log.download]]
+    sha256 = "5da24a5fdc3a778fa0c70ede9451762159743006a2a9ce18d0bc597f595d4509"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-extract_log.v14.4.0.x86_64-apple-darwin14.tar.gz"
+[[libstdcxx-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "e532ef2d9d906e468f12cf1794bc48af791ee319"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[libstdcxx-extract_log.download]]
+    sha256 = "b6282eda74ed1e6ccae4a90c7ea55222110591dc93fa02e3ec9380120dd59d18"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-extract_log.v14.4.0.x86_64-linux-gnu.tar.gz"
+[[libstdcxx-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "95c5b6cfedc700bc8b7d04990729da8cb265f522"
+lazy = true
+libc = "glibc"
+os = "linux"
+sanitize = "memory"
+
+    [[libstdcxx-extract_log.download]]
+    sha256 = "d46f3e018253acc4e10aa3f7e618b39cb45a59797e7cc54371b0fac3bbe00b5e"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-extract_log.v14.4.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
+[[libstdcxx-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "90822e1022bdc157b34b9c8d5e8e824af36c25d6"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[libstdcxx-extract_log.download]]
+    sha256 = "5c22b6ff31918c66803bea77477ded9e66ade7f8f6e652af2e71de08bfebee58"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-extract_log.v14.4.0.x86_64-linux-musl.tar.gz"
+[[libstdcxx-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "bccf82822c4930126c5c525ca89f7b0e5bc0b83a"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[libstdcxx-extract_log.download]]
+    sha256 = "cecbbe1f3a4064f8731217213b07dc4291936734f7711fb858cb380c288d9a68"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-extract_log.v14.4.0.x86_64-unknown-freebsd14.1.tar.gz"
+[[libstdcxx-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "bc2ba5f1c04902332fa72b93532df206699b1b39"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[libstdcxx-extract_log.download]]
+    sha256 = "15cad39297fd2e9deb4978a977dccd6f5f550b5f4e9d754334c8fd19f5fd20d6"
+    url = "https://github.com/JuliaBinaryWrappers/libstdcxx_jll.jl/releases/download/libstdcxx-v14.4.0/libstdcxx-extract_log.v14.4.0.x86_64-w64-mingw32.tar.gz"
