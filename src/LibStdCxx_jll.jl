@@ -1,5 +1,5 @@
-module libstdcxx_jll
+module LibStdCxx_jll
 using LazyJLLWrappers
 @generate_jll_from_toml()
-end # module libstdcxx_jll
+end # module LibStdCxx_jll
 

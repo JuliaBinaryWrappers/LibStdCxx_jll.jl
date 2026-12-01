@@ -1,6 +1,6 @@
 version = "14.4.0"
-name = "libstdcxx_jll"
-uuid = "3ba1ab17-c18f-5d2d-9d5a-db37f286de95"
+name = "LibStdCxx_jll"
+uuid = "476790bb-718c-51bf-8f54-ac0345b4adaf"
 
 [deps]
 Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
