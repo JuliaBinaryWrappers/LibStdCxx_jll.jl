@@ -1,4 +1,4 @@
-version = "11.5.0"
+version = "15.3.2"
 name = "LibStdCxx_jll"
 uuid = "476790bb-718c-51bf-8f54-ac0345b4adaf"
 
@@ -9,4 +9,4 @@ Artifacts = "56f22d72-fd6d-98f1-02f0-08ddc0907c33"
 
 [compat]
 julia = "1.10"
-LazyJLLWrappers = "1.2.7"
+LazyJLLWrappers = "1.2.8"
